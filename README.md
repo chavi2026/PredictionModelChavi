@@ -15,3 +15,38 @@
 ## Conclusion
 
 The Diabetes Prediction System uses machine learning to analyze medical data and predict diabetes risk, helping support early detection and healthcare decision-making.
+
+
+## Methodology
+
+### 1. Setting Up the Environment
+
+The required Python libraries are loaded to support data analysis, preprocessing, model training, and evaluation.
+
+### 2. Loading the Dataset
+
+The house price dataset is imported and explored to understand its structure, features, and overall data quality.
+
+### 3. Preparing the Data
+
+The dataset is cleaned by handling missing values and removing unnecessary inconsistencies. Relevant house features are selected for prediction.
+
+### 4. Processing the Features
+
+The selected features are organized and transformed into a suitable format so that they can be effectively used by the machine learning model.
+
+### 5. Training the Model
+
+The dataset is divided into training and testing sets. A Random Forest Regression model is then trained using the training data to learn patterns between house features and prices.
+
+### 6. Evaluating Performance
+
+The trained model is tested on unseen data, and performance metrics are calculated to measure how accurately it predicts house prices.
+
+### 7. Predicting House Prices
+
+New house details are provided as a list of feature values. The model analyzes these values and estimates the expected price of the house based on patterns learned during training.
+
+### 8. Result Generation
+
+The predicted house price is displayed as the final output, helping users estimate the value of a property.
